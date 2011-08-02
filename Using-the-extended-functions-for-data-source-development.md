@@ -4,7 +4,7 @@ There are 4 principle functions available to the caller ID sources.
 
 They are:
 
-* *[[Using the Extended Functions for Data Source Development#get_url_contents|get_url_contents]]*
+* *[[get_url_contents|Using the Extended Functions for Data Source Development#get_url_contents]]*
 
   Returns a string containing the contents of url specified by _url_ and other optional parameters.
 
