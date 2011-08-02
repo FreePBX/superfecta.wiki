@@ -17,7 +17,7 @@ Don’t decompress the archive!
 
 **Step 2:** Use a web browser to access FreePBX on your PBX. Choose Tools, Module Admin, Upload Module. 
 
-Now, browse to the superfecta-x.x.x.tgz  file on your Desktop and click the Upload button. Now click local module administration, scroll down and click on CID Superfecta and then the Install radio button. Now click Process, and complete the usual FreePBX install and reload process.
+Now, browse to the superfecta-latest.tgz  file on your Desktop and click the Upload button. Now click local module administration, scroll down and click on CID Superfecta and then the Install radio button. Now click Process, and complete the usual FreePBX install and reload process.
 
 **Step 3:** Use a web browser to access FreePBX on your PBX. Choose Setup, CID Superfecta.
 
