@@ -1,5 +1,6 @@
 ## Articles
 [[Understanding-Superfecta-CID---DID-Rules]]
+[[Working-with-GIT]]
 
 ## Articles Related to the 2.2.x Releases
 ### Users
