@@ -7,8 +7,15 @@ Change directory to the superfecta directory
 Fetch all remote branch information  
 `git fetch`  
 
-
+Checkout and track remote branch v2.2.5.x from remote named 'origin'  
 `git branch --track v2.2.5.x origin/v2.2.5.x`  
+
+Used to checkout branch v2.2.5.x  
 `git checkout v2.2.5.x`  
+
+Used to checkout master  
+`git checkout master`  
+
+Used to Merge branch v2.2.5.x into Master  
 `git checkout master`  
 `git merge v2.2.5.x`  
