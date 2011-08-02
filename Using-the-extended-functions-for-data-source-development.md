@@ -1,28 +1,17 @@
-h1. Using the Extended Functions for Data Source Development
-
+## Using the Extended Functions for Data Source Development
 There are 4 principle functions available to the caller ID sources.
 
 They are:
 
-* *[[get_url_contents|Using the Extended Functions for Data Source Development#get_url_contents]]*
+* *[[get_url_contents|Using the Extended Functions for Data Source Development#get_url_contents]]* Returns a string containing the contents of url specified by _url_ and other optional parameters.
 
-  Returns a string containing the contents of url specified by _url_ and other optional parameters.
+* *[[match_pattern|Using the Extended Functions for Data Source Development#match_pattern]]* Parses Asterisk dial patterns...
 
-* *[[Using the Extended Functions for Data Source Development#match_pattern|match_pattern]]*
+* *[[cisf_url_encode_array|Using the Extended Functions for Data Source Development#cisf_url_encode_array]]* Encode an array for transmission in http request...
 
-  Parses Asterisk dial patterns...
+* *[[cisf_find_area|Using the Extended Functions for Data Source Development#cisf_find_area]]* Search an array of area codes...
 
-* *[[Using the Extended Functions for Data Source Development#cisf_url_encode_array|cisf_url_encode_array]]*
-
-  Encode an array for transmission in http request...
-
-* *[[Using the Extended Functions for Data Source Development#cisf_find_area|cisf_find_area]]*
-
-  Search an array of area codes...
-
-h1. &nbsp;
-
-h1. match_pattern
+### match_pattern
 
 (Available in Superfecta v2.2.4 - 2.2.X)
 
