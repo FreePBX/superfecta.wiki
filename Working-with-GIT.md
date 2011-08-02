@@ -12,6 +12,11 @@ Checkout and track remote branch v2.2.5.x from remote named 'origin'
 `git branch --track v2.2.5.x origin/v2.2.5.x`  
 
 ##Working with the branches  
+Push/Commit local changes to remote server  
+`git add -A`  
+`git commit -m "Commit Message"`  
+`git push`  
+
 Used to checkout branch v2.2.5.x  
 `git checkout v2.2.5.x`  
 
