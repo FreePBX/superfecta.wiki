@@ -11,7 +11,7 @@ If you have created your own data source, or performed custom modification to an
 
 =head4 Installation:
 
-B<Step 1:> Download the most current version of the module to your desktop L<From Here|http://www.the159.com/superfecta/superfecta-latest.tgz>
+B<Step 1:> Download the most current version of the module to your desktop from here: http://www.the159.com/superfecta/superfecta-latest.tgz
 
 Don’t decompress the archive!
 
