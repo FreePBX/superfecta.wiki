@@ -11,12 +11,14 @@ Fetch all remote branch information
 Checkout and track remote branch v2.2.5.x from remote named 'origin'  
 `git branch --track v2.2.5.x origin/v2.2.5.x`  
 
+##Working with the branches  
 Used to checkout branch v2.2.5.x  
 `git checkout v2.2.5.x`  
 
 Used to checkout master  
 `git checkout master`  
 
+##Merging branches into the Master branch  
 Used to Merge branch v2.2.5.x into Master  
 `git checkout master`  
 `git merge v2.2.5.x`  
