@@ -15,15 +15,15 @@ They are:
 
 (Available in Superfecta v2.2.4 - 2.2.X)
 
-h2. Description:
+#### Description:
 
 * *match_pattern (string _pattern_, string _number_)*
 
   Parses Asterisk dial patterns and produces a resulting number if the match is successful or false if there is no match.
 
-h2. Parameters:
+#### Parameters:
 
-> h3. Parm1  -- (required)
+#### Parm1  -- (required)
 
 > Explain parm1.
 
