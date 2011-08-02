@@ -1,6 +1,6 @@
 In order to best understand the flexibility of CID/DID Rules, and apply best practices when using them, it helps to have a basic understanding how Superfecta operates under the hood.
 
-##Superfecta Theory of Operation
+###Superfecta Theory of Operation
 
 In simple terms, Caller ID Superfecta is a means of matching a CID (caller phone number) with a CNAM (caller name). To do this Superfecta employs devices named schemes and lookup sources. The lookup source (or just 'lookup') is a set of commands that take the CID and attempt to match it to a CNAM from a particular resource. There are dozens of lookup sources, and more are constantly being added as CNAM resources are discovered and as developers exploit them. For flexibility, groups of lookup sources are combined into schemes. By combining lookup sources with schemes in different ways, Superfecta can be customized to the individual user's preference.
 From a top level point of view, this is the philosophy of Superfecta operation:
@@ -21,7 +21,7 @@ From a top level point of view, this is the philosophy of Superfecta operation:
 
 By truly understanding the above, it is possible to create a complex arrangement of schemes and sources to achieve fast lookups, get accurate CNAM and avoid polluting your send to sources with less than ideal CNAM data.
 
-##Real World Example
+###Real World Example
 
 1. Let us suppose there is a PBX (located in USA/CAN) that has both analog and VOIP trunks. Further suppose that incoming calls come in with a variety of CID lengths: 7 digits for local analog calls, 11 digits for long distance analog calls and 10 digits for VOIP calls. There are 11 digit analog DIDs, 10 digit VOIP DIDs and even an 11 Digit toll free DID. Analog DIDs provide useful CNAM but the VOIP DIDs provide no usable CNAM.
 
