@@ -51,10 +51,7 @@ This module is compatible with the security models used in, and has been tested 
 
 "Elastix":http://www.elastix.org/
 
-#### Special Installation Steps for Elastix users
-
-B<Asterisk Compatibility>
-
+**Asterisk Compatibility**
 This Module is tested and known to work with Asterisk versions 1.4 - 1.8.
 
 **_Credits:_**
