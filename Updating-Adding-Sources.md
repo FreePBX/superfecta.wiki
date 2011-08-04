@@ -1,0 +1,1 @@
+When you are finished updating or adding sources to the superfecta project you must remember to run: ``./generate_source_list_xml.php``
