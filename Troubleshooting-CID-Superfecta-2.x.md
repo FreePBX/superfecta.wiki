@@ -1,7 +1,7 @@
 ## Trouble Shooting The CallerID Superfecta Module
 ### Problem : Running Superfecta Debug Mode Shows *'Undefined index'* errors in data sources
 
-+Problem:+
+**Problem:**
 Running Superfecta Debug Mode Shows *'Undefined index'* errors in data sources, such as:
 
 <pre>
@@ -16,13 +16,13 @@ not found
 result took 0.0004 seconds.
 </pre>
 
-+Correction:+
+**Correction:**
 The data sources have configuration parameters that need to be saved.
 To get rid of the notices, click on the Superfecta Data Source that is creating the notice, then click the apply button. Don't forget to fill out the needed config information if the data source doesn't supply default values.
 
 ### Problem:  Caller ID Superfecta Module Doesn't Work.
 
-Problem:  
+**Problem:**
 The Caller ID Superfecta Module Doesn't Work. Debug doesnt produce results, and/or no caller ID is sent to the phones.
 
 To see if the Superfecta program itself is running correctly on your system, using Firefox (if possible), make sure you are logged out of FreePBX, then try:
@@ -38,15 +38,10 @@ You should receive a single line with your CNAM result. If that works, Superfect
 
 ### Problem : Debug works but no CNAM appears on phone(s)
 
-Problem:
+**Problem:**
 Debug works as expected and retuns proper CNAM when testing, but CNAM never appears on the phone(s) on incoming calls
 
-+Correction:+
+**Correction:**
 This is usually caused by using a maint password containing non-alphanumic characters.
-
-### Problem:  Caller ID Superfecta Module Doesn't Finish Debug Runs. 
-
-Problem:  
-The Caller ID Superfecta Module Doesn't Finish Debug Runs. Shows some text but then stops with errors.
 
 See also:
