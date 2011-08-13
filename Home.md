@@ -7,7 +7,7 @@
 ### Users
 [Installing CID Superfecta 2.x](https://github.com/tm1000/Caller-ID-Superfecta/wiki/Installing-Caller-ID-Superfecta-v2.2.5-Module-for-FreePBX)
 
-[CID Superfecta 2.x Dependencies](2.x-Dependencies)
+[CID Superfecta 2.x Dependencies](https://github.com/tm1000/Caller-ID-Superfecta/wiki/2.x-Dependencies)
 
 [Troubleshooting CID Superfecta 2.x](https://github.com/tm1000/Caller-ID-Superfecta/wiki/Troubleshooting-CID-Superfecta-2.x)
 ### Developers
