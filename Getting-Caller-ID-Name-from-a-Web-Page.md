@@ -35,9 +35,9 @@ Here is a sample regex that might be used in the code:
 ```
 $pattern = "/www\.truelocal\.com\.au\/business\/(.+?)\/.*$thenumber/";
 ```
-This defines the variable `$pattern` to the regex between the quotes.  The regex must start and end with the `/` character, and you will notice numerous backslash '\' escape characters.  In a regex definition, there are metacharacters which have special meanings, an example is the `?`.  If I want to match the literal ? in the text string I escape it by preceding it with a backslash.  The other critical part is the part between the `( )`, this is a sub regex, and defines the area in the text where we would find the CNAM.  Once the regex is defined, you do the search with:
+This defines the variable `$pattern` to the regex between the quotes.  The regex must start and end with the `/` character, and you will notice numerous backslash `\` escape characters.  In a regex definition, there are metacharacters which have special meanings, an example is the `?`.  If I want to match the literal `?` in the text string, escape it by preceding it with a backslash.  The other critical part is the part between the `( )`, this is a sub regex, and defines the area in the text where we would find the CNAM.  Once the regex is defined, you do the search with:
 `preg_match($pattern, $value, $match);`
 This will return an array variable $match, and if you structured the regex properly with a regex and a single sub regex, $match will be an array of two values, such as:
-`$match[0] = "www.truelocal.com.au/business\business_name/<business_number>/"`
+`$match[0] = "www.truelocal.com.au/business/business_name/<business_number>/"`
 `$match[1] = "business_name"`
 From this point it is just a matter of cleaning up the name and assigning a value to `$name`
