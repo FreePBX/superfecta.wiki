@@ -23,7 +23,7 @@ $fh = fopen($myFile, 'w') or die("can't open file");
 fwrite($fh, $value);
 fclose($fh);
 ```
-You can use the contents of the `/bin/superfecta.txt` file to hone the URL and make sure you are searching for text that is actually available.  For the text that follows, I will assume the get_url_contents is returning a block of text that includes the following:
+You can use the contents of the `/bin/superfecta.txt` file to hone the URL and make sure you are searching for text that is actually useful.  For the text that follows, I will assume that get_url_contents is returning a block of text that includes the following:
 ```
 <big long string of characters>...www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/<business_number>/ ...
 <another big long string of characters>
