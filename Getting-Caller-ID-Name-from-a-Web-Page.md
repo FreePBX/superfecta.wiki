@@ -11,7 +11,7 @@ A simple site may permit direct searching a URL of the form
 Here is a complex example of a URL where we are searching an Australian site with google and the phone number is broken up into smaller parts called $num1, $num2 and $num3:
 `http://www.google.com/search?num=30&hl=en&lr=&safe=off&as_qdr=all&q=%22".$num1."+".$num2."+".$num3."%22+site%3Awww.yellowpages.com.au+-site%3Awww.yellowpages.com.au%2Fsearch&btnG=Search`
 There then follows the actual url capture which is done by the function `get_url_contents` which may look something like this:
-`$value = get_url_contents($url);
+`$value = get_url_contents($url);`
 During development, I will add the following lines immediately after get_url_contensts line, which will dump the url contents into a text file which I can then examine, copy/paste etc:
 ```php
 $myFile = "/var/www/html/admin/modules/superfecta/bin/superfecta.txt";
@@ -20,3 +20,16 @@ fwrite($fh, $value);
 fclose($fh);
 ```
 ### Searching through the url contents
+There are several ways to search through a block of text for a specific string of characters, but most of the later web sources do this by means of a regular expression or regex.  Regexes are very complex constructions which take more than a bit of time to master.  Once you get the hang of it though, it is really the only way to go.  Here are a few resources you can use to get introduced and up to speed on regexes:
+http://en.wikipedia.org/wiki/Regular_expression
+http://www.regular-expressions.info/
+
+Once you are ready to actually construct a regex, an online tester is a must.  There are many but this one is my favorite:
+http://myregextester.com/index.php
+Here is a sample regex that might be used in the code:
+`$pattern = "/www\.truelocal\.com\.au\/business\/(.+?)\/.*$thenumber/";`
+This defines the variable `$pattern` to the regex between the quotes.  The regex must start and end with the / character, and you will notice numerous backslash '\' escape characters in the regex.  In a regex definition, there are metacharacters which have special meanings, example the `?`.  If I want to match the literal ? in the text string I escape it by preceding it with a backslash.  The other critical part is the part between the `( )`, this is a sub regex, and defines the area in the text where we would find the CNAM.  Once the regex is defined, you do the search with:
+`preg_match($pattern, $value, $match);`
+This will return an array variable $match, and if you structured the regex properly $match will be an array of two values, such as:
+`$match[0] = "www.truelocal.com.au/business\business_name/<business_number>/"`
+`$match[1] = "business_name"`
