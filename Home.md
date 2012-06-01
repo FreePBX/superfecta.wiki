@@ -14,6 +14,7 @@
 [Troubleshooting CID Superfecta 2.x](https://github.com/tm1000/Caller-ID-Superfecta/wiki/Troubleshooting-CID-Superfecta-2.x)
 ### Developers
 [[Using the Extended Functions for Data Source Development]]
+[[Getting-CNAM-from-a-Web-Page]]
 
 ## Articles Related to the 3.x Releases
 
