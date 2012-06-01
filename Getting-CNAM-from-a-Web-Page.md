@@ -49,4 +49,4 @@ This will return an array variable $match, and if you structured the regex prope
 $match[0] = "www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/asdfaskldjfasdjf/<business_number>/"
 $match[1] = "business_name"
 ```
-From this point it is just a matter of cleaning up the name and assigning a value to `$caller_id`
+From this point it is just a matter of cleaning up the $match[1] variable and assigning a value to `$caller_id`
