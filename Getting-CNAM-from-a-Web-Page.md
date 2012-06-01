@@ -1,7 +1,7 @@
 Getting Caller ID Names (CNAM) from the internet is a pain in the but and worse, seems to require a fair bit of maintenance as web pages change their outputs.  Enough people ask about how to create/debug/understand web lookup sources that this page was created to give them a push in the right direction.
 
 ## Big Picture
-Individual lookup sources for Superfecta 2.x are stored in the folder `/var/www/html/admin/modules/superfecta/bin/` in individual PHP files.  Even with a vague understanding of programming languages, when you look thru one of these files you will get a sense of what is being accomplished.  For web lookups there are two main parts, getting the contents of a URL and searching through those contents for the CNAM.  The phone number variable is available in the PHP code as the variable `$thenumber` and when found you set the CNAM to the variable `$name`.
+Individual lookup sources for Superfecta 2.x are stored in the folder `/var/www/html/admin/modules/superfecta/bin/` in individual PHP files.  Even with a vague understanding of programming languages, when you look thru one of these files you will get a sense of what is being accomplished.  For web lookups there are two main parts, getting the contents of a URL and searching through those contents for the CNAM.  The phone number variable is available in the PHP code as the variable `$thenumber` and when found you set the CNAM to the variable `$caller_id`.
 
 ### get_url_contents
 Somewhere in the code you will see a line similar to this:
@@ -42,4 +42,4 @@ This will return an array variable $match, and if you structured the regex prope
 $match[0] = "www.truelocal.com.au/business/business_name/<business_number>/"
 $match[1] = "business_name"
 ```
-From this point it is just a matter of cleaning up the name and assigning a value to `$name`
+From this point it is just a matter of cleaning up the name and assigning a value to `$caller_id`
