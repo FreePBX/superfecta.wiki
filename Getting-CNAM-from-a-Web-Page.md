@@ -25,7 +25,7 @@ fclose($fh);
 ```
 You can use the contents of the `/bin/superfecta.txt` file to hone the URL and make sure you are searching for text that is actually useful.  For the text that follows, I will assume that get_url_contents is returning a block of text that includes the following:
 ```
-<big long string of characters>...www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/<business_number>/ ...
+<big long string of characters>...www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/ a few more random characters, <business_number> ...
 <another big long string of characters>
 ```
 We have identified a unique string that appears in the returned text and we want to extract the business name between the two / characters.  
@@ -40,13 +40,13 @@ Once you are ready to actually construct a regex, an online tester is a must.  T
 
 Here is a sample regex that might be used in the code:
 ```php
-$pattern = "/www\.truelocal\.com\.au\/business\/.*?\/(.*?)\/.*$thenumber/";
+$pattern = "/www\.truelocal\.com\.au\/business\/.*?\/(.*?)\/.*?$thenumber/";
 ```
-This defines the variable `$pattern` to the regex between the quotes. Strings between double quotes in PHP will automatically get the `$variable` names substituted with the variable value. The regex must start and end with the `/` character, and you will notice numerous backslash `\` escape characters.  In a regex definition, there are metacharacters which have special meanings, an example is the `.` (period).  If I want to match the literal `.` in the text string like in the URL www.truelocal.com.au, it is necessary to escape each metacharacter by preceding it with a backslash.  The other critical part is the part between the `( )`, this is a sub regex, and defines the area in the text where we would find the CNAM.  There is another tip that is rather important for constructing regexes for this purpose, and that is the use of the `.*`.  The `.` is the metacharacter to match any character and the `*` which means to repeat the preceding character zero or more times. Used together, it is a replacement for a series of any characters of unknown length, which comes in very handy when searching thru html.  The problem is that the `*` will take as many characters as it can and still get a valid match, which usually gives unpredictable results for this application, the solution is to modify the `*` with a `?` which tells it to use the least number of characters as possible.  I have gotten into the habit of using `.*?` (dot, star, question) for ignoring a series of unknown characters. Once the regex is defined, you do the search with:
+This defines the variable `$pattern` to the regex between the quotes. Strings between double quotes in PHP will automatically get the `$variable` names substituted with the variable value. The regex must start and end with the `/` character, and you will notice numerous backslash `\` escape characters.  In a regex definition, there are metacharacters which have special meanings, an example is the `.` (period).  If I want to match the literal `.` in the text string like in the URL www.truelocal.com.au, it is necessary to escape each metacharacter by preceding it with a backslash.  The other critical part is the part between the `( )`, this is a sub regex, and defines the area in the text where we would find the CNAM.  There is another tip that is rather important for constructing regexes for this purpose, and that is the use of the `.*`.  The `.` is the metacharacter to match any character and the `*` which means to repeat the preceding character zero or more times. Used together, it is a replacement for a series of any characters of unknown length, which comes in very handy when searching thru html.  The problem is that the `*` will take as many characters as it can and still get a valid match, which usually gives unpredictable results for this application, the solution is to modify the `*` with a `?` which tells it to use the least number of characters as possible.  I have gotten into the habit of using `.*?` (dot, star, question) for ignoring a series of unknown characters. The regex above is looking for a series of characters starting with `www.truelocal.com.au/business/` followed by a string of unknown characters of unknown length, followed by a `/` followed by another string of unknown characters of unknown length this time in ( ) which indicates the name we are looking for, followed by a `/` then a some more random characters then the phone number we are searching for.  Once the regex is defined, you do the search with:
 `preg_match($pattern, $value, $match);`
 This will return an array variable $match, and if you structured the regex properly with a regex and a single sub regex, $match will be an array of two values, such as:
 ```php
-$match[0] = "www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/<business_number>/"
+$match[0] = "www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/asdfaskldjfasdjf/<business_number>/"
 $match[1] = "business_name"
 ```
 From this point it is just a matter of cleaning up the name and assigning a value to `$caller_id`
