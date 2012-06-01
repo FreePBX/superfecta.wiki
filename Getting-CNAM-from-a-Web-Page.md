@@ -30,8 +30,8 @@ There are several ways to search through a block of text for a specific string o
 * http://en.wikipedia.org/wiki/Regular_expression
 * http://www.regular-expressions.info/
 
-Once you are ready to actually construct a regex, an online tester is a must.  There are many but this one is my favorite:
-http://myregextester.com/index.php
+Once you are ready to actually construct a regex, an online tester is a must.  There are many but this one is my favorite:  http://myregextester.com
+
 Here is a sample regex that might be used in the code:
 ```php
 $pattern = "/www\.truelocal\.com\.au\/business\/(.+?)\/.*$thenumber/";
