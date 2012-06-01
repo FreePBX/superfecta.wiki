@@ -38,7 +38,7 @@ There are several ways to search through a block of text for a specific string o
 
 Once you are ready to actually construct a regex, an online tester is a must.  There are many but this one is my favorite:  http://myregextester.com  With this site you can toggle between preg_match and preg_match_all which I found handy, as well as toggle an explanation of your regex.  It also properly displays the text which I discovered many online testers don't.
 
-Here is a sample regex that might be used in the code:
+Here is a sample regex that might be used to search the returned URL contents displayed above:
 ```php
 $pattern = "/www\.truelocal\.com\.au\/business\/.*?\/(.*?)\/.*?$thenumber/";
 ```
