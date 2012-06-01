@@ -23,7 +23,7 @@ $fh = fopen($myFile, 'w') or die("can't open file");
 fwrite($fh, $value);
 fclose($fh);
 ```
-You can use the contents of the superfecta.txt file to hone the URL and make sure you are searching for text that is actually available.
+You can use the contents of the `/bin/superfecta.txt` file to hone the URL and make sure you are searching for text that is actually available.
 ### Searching through the URL contents
 There are several ways to search through a block of text for a specific string of characters, but most of the later web sources do this by means of a regular expression or regex.  Regexes are very complex constructions which take more than a bit of time to master.  Once you get the hang of it though, it is really the only way to go.  Here are a few resources you can use to get introduced and up to speed on regexes:
 http://en.wikipedia.org/wiki/Regular_expression
