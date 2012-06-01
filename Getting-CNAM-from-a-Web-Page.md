@@ -12,7 +12,7 @@ A simple site may permit direct searching a URL of the form:
 ```php
 $url = "http://numberlooker.com/search?$thenumber";
 ```
-Here is a complex example of a URL where we are searching an Australian site with google and the phone number is broken up into smaller parts called `$num1`, `$num2` and `$num3`:
+Here is a complex example of a URL where we are searching the Australian yellow pages with google (because the site doesn't have reverse lookup itself) and the phone number is formatted into smaller parts with variables `$num1`, `$num2` and `$num3`:
 ```php
 http://www.google.com/search?num=30&hl=en&lr=&safe=off&as_qdr=all&q=%22".$num1."+".$num2."+".$num3."%22+site%3Awww.yellowpages.com.au+-site%3Awww.yellowpages.com.au%2Fsearch&btnG=Search
 ```
