@@ -27,8 +27,8 @@ You can use the contents of the `/bin/superfecta.txt` file to hone the URL and m
 ### Searching through the URL contents
 There are several ways to search through a block of text for a specific string of characters, but most of the later web sources do this by means of a regular expression or regex.  Regexes are very complex constructions which take more than a bit of time to master.  Once you get the hang of it though, it is really the only way to go.  Here are a few resources you can use to get introduced and up to speed on regexes:
 
-1. http://en.wikipedia.org/wiki/Regular_expression
-2. http://www.regular-expressions.info/
+* http://en.wikipedia.org/wiki/Regular_expression
+* http://www.regular-expressions.info/
 
 Once you are ready to actually construct a regex, an online tester is a must.  There are many but this one is my favorite:
 http://myregextester.com/index.php
