@@ -5,7 +5,7 @@ Individual lookup sources for Superfecta 2.x are stored in the folder `/var/www/
 
 ### get_url_contents
 Somewhere in the code you will see a line similar to this:
-`$url = "<url that searches somewhere for something>";`
+```$url = "<url that searches somewhere for something>";```
 A simple site may permit direct searching a URL of the form
 `$url = "http://numberlooker.com/search?$thenumber";`
 Here is a complex example of a URL where we are searching an Australian site with google and the phone number is broken up into smaller parts called $num1, $num2 and $num3:
