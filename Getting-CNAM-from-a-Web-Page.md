@@ -25,8 +25,8 @@ fclose($fh);
 ```
 You can use the contents of the `/bin/superfecta.txt` file to hone the URL and make sure you are searching for text that is actually useful.  For the narrative that follows, I will assume that get_url_contents is returning a block of text that includes the following:
 ```
-<big long string of characters>...www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/ a few more random characters, <business_number> ...
-<another big long string of characters>
+<big long string of characters>...www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/ a few more
+random characters, <business_number> ...<another big long string of characters>
 ```
 We have identified a unique string that appears in the returned text and we want to extract the business name between the two / characters.  
 
