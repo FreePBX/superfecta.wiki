@@ -61,4 +61,4 @@ From this point it is just a matter of cleaning up the desired value of `$match[
 * urldecode  <-- This is important because phones don't behave the same as browsers.
 
 and assigning a value to
-```$caller_id = strip_tags(trim(urldecode($match[ ])));```
+```$caller_id = urldecode(trim(strip_tags($match[ ])));```
