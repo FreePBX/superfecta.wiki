@@ -55,4 +55,4 @@ $match[1][0] = "www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/asdfask
 $match[1][1] = "business_name"
 ```
 
-From this point it is just a matter of cleaning up the `$match[1]` variable and assigning a value to `$caller_id`
+From this point it is just a matter of cleaning up the desired value of `$match[ ]` perhaps with the trim and strip_tags commands and assigning a value to `$caller_id`
