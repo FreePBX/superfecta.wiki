@@ -28,7 +28,7 @@ Formerly I would open the URL in a web browser and view the page source in order
 <big long string of characters>...www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/
 asdfaskldjfasdjf/<business_number>/ ...<another big long string of characters>
 ```
-So in from the huge block of returned characters, we want to identify a unique string that contains the CNAM.  In the above example, we want to extract the business name between the two / characters.  
+So from the possibly huge block of returned characters, we want to identify a unique string that contains the CNAM.  In the above example, we want to extract the business name between the two / characters.  
 
 ### Searching through the URL contents
 There are several ways to search through a block of text for a specific string of characters, but most of the later web sources do this by means of a regular expression or regex.  Regexes are very complex constructions which take more than a bit of time to master.  Once you get the hang of it though, it is really the only way to go.  Here are a few resources you can use to get introduced and up to speed on regexes:
