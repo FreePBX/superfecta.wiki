@@ -58,6 +58,7 @@ $match[1][1] = "business_name"
 From this point it is just a matter of cleaning up the desired value of `$match[ ]` with:
 * strip_tags
 * trim
-* urldecode  <-- New
+* urldecode  <-- This is important because phones don't behave the same as browsers.
 
-and assigning a value to `$caller_id`
+and assigning a value to
+```$caller_id = strip_tags(trim(urldecode($match[ ])));
