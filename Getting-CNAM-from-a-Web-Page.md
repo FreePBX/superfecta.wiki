@@ -6,29 +6,29 @@ Individual lookup sources for Superfecta 2.x are stored in the folder `/<webroot
 ### get_url_contents
 Looking at one of the existing web lookup sources, somewhere in the code you will see a line similar to this:
 ```php
-$url = "<url that searches somewhere for something>";
+$url = "<URL structured to return CNAM results>";
 ```
-A simple site may permit direct searching a URL of the form:
+A simple example would be a site that permits direct searching a URL of the form:
 ```php
 $url = "http://numberlooker.com/search?$thenumber";
 ```
-Here is a complex example of a URL where we are searching the Australian yellow pages with google (because the site doesn't have reverse lookup itself) and the phone number is formatted into smaller parts with variables `$num1`, `$num2` and `$num3`:
+Here is a complex example of a URL searching the Australian yellow pages with google (because the site doesn't have reverse lookup itself) and where the phone number is broken into smaller parts with variables `$num1`, `$num2` and `$num3`:
 ```php
 http://www.google.com/search?num=30&hl=en&lr=&safe=off&as_qdr=all&q=%22".$num1."+".$num2."+".$num3."%22+site%3Awww.yellowpages.com.au+-site%3Awww.yellowpages.com.au%2Fsearch&btnG=Search
 ```
-There then follows the actual url capture which is done by the function `get_url_contents` which may look something like this: `$value = get_url_contents($url);`  During development, I will add the following lines immediately after get_url_contents line, which will dump the url contents into a text file which I can then examine, copy/paste etc:
+There then follows the actual url capture which is done by the function `get_url_contents` which would looks like this: `$value = get_url_contents($url);`  Superfecta ver. 2.2.5 and earlier has no ability to do any logging, so it is necessary for the dev to tweak things.  During development, I will add the following lines immediately after get_url_contents line, which will dump the URL contents to a text file which I can then examine, copy/paste etc:
 ```php
 $myFile = "/var/www/html/admin/modules/superfecta/bin/superfecta.txt";
 $fh = fopen($myFile, 'w') or die("can't open file");
 fwrite($fh, $value);
 fclose($fh);
 ```
-You can use the contents of the `/bin/superfecta.txt` file to hone the URL and make sure you are searching for text that is actually useful.  For the narrative that follows, I will assume that get_url_contents is returning a block of text that includes the following:
+Formerly I would open the URL in a web browser and view the page source in order to see the URL contents, and this will ususally, but not always work.  The get_url_contents function may return slightly different characters than what the browser source displays.  The above method is better.  You can use the contents of the `/bin/superfecta.txt` file to hone the URL and make sure you are searching for text that is actually useful.  For the narrative that follows, I will assume that get_url_contents is returning a block of text that includes the following:
 ```
 <big long string of characters>...www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/
 asdfaskldjfasdjf/<business_number>/ ...<another big long string of characters>
 ```
-We have identified a unique string that appears in the returned text and we want to extract the business name between the two / characters.  
+So in from the huge block of returned characters, we want to identify a unique string that contains the CNAM.  In the above example, we want to extract the business name between the two / characters.  
 
 ### Searching through the URL contents
 There are several ways to search through a block of text for a specific string of characters, but most of the later web sources do this by means of a regular expression or regex.  Regexes are very complex constructions which take more than a bit of time to master.  Once you get the hang of it though, it is really the only way to go.  Here are a few resources you can use to get introduced and up to speed on regexes:
@@ -49,4 +49,10 @@ This will return an array variable $match, and if you structured the regex prope
 $match[0] = "www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/asdfaskldjfasdjf/<business_number>/"
 $match[1] = "business_name"
 ```
+Suppose that you manage to structure a regex that is perfect but it matches several places in the URL results.  You know that you always want to ignore the first one, and take the second match.  In this case you want to use preg_match_all like this `preg_match_all($pattern, $value, $match);`.  In this case the `$match` variable will be a 2d array, part of the contents might look something like this:
+```php
+$match[1][0] = "www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/asdfaskldjfasdjf/<business_number>/"
+$match[1][1] = "business_name"
+```
+
 From this point it is just a matter of cleaning up the `$match[1]` variable and assigning a value to `$caller_id`
