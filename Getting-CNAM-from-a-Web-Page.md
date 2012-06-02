@@ -4,7 +4,7 @@ Getting Caller ID Names (CNAM) from the internet is a pain in the but and worse,
 Individual lookup sources for Superfecta 2.x are stored in the folder `/<webroot>/admin/modules/superfecta/bin/` which in Centos translates to `/var/www/html/admin/modules/superfecta/bin/` in individual PHP files.  Even with a vague understanding of programming languages, when you look thru one of these files you will get a sense of what is being accomplished.  For web lookups there are two main parts, getting the contents of a URL and searching through those contents for the CNAM.  The phone number variable is available in the PHP code as the variable `$thenumber` and when found you set the CNAM to the variable `$caller_id`.
 
 ### get_url_contents
-Somewhere in the code you will see a line similar to this:
+Looking at one of the existing web lookup sources, somewhere in the code you will see a line similar to this:
 ```php
 $url = "<url that searches somewhere for something>";
 ```
