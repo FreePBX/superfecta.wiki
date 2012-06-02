@@ -49,7 +49,7 @@ This will return an array variable $match, and if you structured the regex prope
 $match[0] = "www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/asdfaskldjfasdjf/<business_number>/"
 $match[1] = "business_name"
 ```
-Suppose that you manage to structure a regex that is perfect but it matches several places in the URL results.  You know that you always want to ignore the first one, and take the second match.  In this case you want to use preg_match_all like this `preg_match_all($pattern, $value, $match);`.  In this case the `$match` variable will be a 2d array, part of the contents might look something like this:
+Suppose that you manage to structure a regex that is perfect but it matches several places in the URL results.  You know that you always want to ignore the first one, and take the second match.  In this case you want to use `preg_match_all` like this `preg_match_all($pattern, $value, $match);`.  In this case the `$match` variable will be a 2d array, part of the contents might look something like this:
 ```php
 $match[1][0] = "www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/asdfaskldjfasdjf/<business_number>/"
 $match[1][1] = "business_name"
