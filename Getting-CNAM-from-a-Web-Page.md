@@ -23,7 +23,7 @@ $fh = fopen($myFile, 'w') or die("can't open file");
 fwrite($fh, $value);
 fclose($fh);
 ```
-Formerly I would open the URL in a web browser and view the page source in order to see the URL contents, and this will ususally, but not always work.  The online regex tester, myregextester.com also allows you to get the html output from a URL which is handy.  The get_url_contents function may return slightly different characters than what the browser source displays.  The above method is better.  You can use the contents of the `/bin/superfecta.txt` file to hone the URL and make sure you are searching for text that is actually useful.  For the narrative that follows, I will assume that get_url_contents is returning a block of text that includes the following:
+Formerly I would open the URL in a web browser and view the page source in order to see the URL contents, and this will ususally, but not always work.  The online regex tester, myregextester.com also allows you to get the html output directly from a URL which is handy, but you need to confirm it is seeing the same as what get_url_contents is, first compare it to the superfecta.txt output.  The get_url_contents function may return slightly different characters than what the browser source displays.  The above method is better.  You can use the contents of the `/bin/superfecta.txt` file to hone the URL and make sure you are searching for text that is actually useful.  For the narrative that follows, I will assume that get_url_contents is returning a block of text that includes the following:
 ```
 <big long string of characters>...www.truelocal.com.au/business/adHJKhHlkjHJ/business_name/
 asdfaskldjfasdjf/<business_number>/ ...<another big long string of characters>
