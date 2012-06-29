@@ -1,4 +1,4 @@
-## Using the Extended Functions for Data Source Development
+
 There are 4 principle functions available to the caller ID sources.
 
 They are:
@@ -12,14 +12,11 @@ They are:
 * *[[cisf_find_area|Using the Extended Functions for Data Source Development#cisf_find_area]]* Search an array of area codes...
 
 ### match_pattern
-
 (Available in Superfecta v2.2.4 - 2.2.X)
 
 #### Description:
-
 * *match_pattern (string _pattern_, string _number_)*
-
-  Parses Asterisk dial patterns and produces a resulting number if the match is successful or false if there is no match.
+Parses Asterisk dial patterns and produces a resulting number if the match is successful or false if there is no match.
 
 #### Parameters:
 
