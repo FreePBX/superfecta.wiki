@@ -1,4 +1,3 @@
-
 There are 4 principle functions available to the caller ID sources.
 
 They are:
@@ -162,19 +161,19 @@ Returns a string containing the contents of url specified by _url_ and other opt
 
 ## Parameters:
 
-### url  -- (required)
+#### url  -- (required)
 A string containing the full url of the page you would like to receive.
 
-### post_data  -- (optional)
+#### post_data  -- (optional)
 An array containing the data you would like to post.  If not provided or set to false, no data will be posted.
 
-### referrer -- (optional)
+#### referrer -- (optional)
 A string containing the full url of the referring page.  If not provided or set to false, no referrer will be used.
 
-### cookie_file -- (optional)
+#### cookie_file -- (optional)
 A string containing the full path to the file you will use to store cookie data.  If not provided or set to false, cookies will not be used.
 
-### useragent -- (optional)
+#### useragent -- (optional)
 A string containing the user agent to masquerade as.  If not provided or set to false, the default user agent is:
 Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.1) Gecko/20061204 Firefox/2.0.0.1
 
@@ -192,7 +191,7 @@ $result = get_url_contents($url);
 
 ### Post data
 
-><pre>
+```php
 // Create the post array.  The key is the form element's name, the value is the form element's value
 $post_data = array(
     "form_element_name_1" => "form_element_value_1",
@@ -205,11 +204,11 @@ $url = "http://www.maypage.com/form_proccessing_page";
 
 // Post the form data and return the results
 $result = get_url_contents($url, $post_data);
-</pre>
+```
 
-> h3. Using cookies and referrer to post data to a page requiring cookies and a referrer.
+###  Using cookies and referrer to post data to a page requiring cookies and a referrer.
 
-><pre>
+```php
 // Set the referring page.  In this case, it is the url of the page containing the form.
 $referrer ="http://www.telekom.rs/WhitePages/SearchPage.asp";
 
@@ -241,4 +240,4 @@ $result = get_url_contents($url,$post_data,$referrer,$cookie_file);
 
 // Delete the temporary cookie file, since we no longer need it
 @unlink($cookie_file);
-</pre>
+```
