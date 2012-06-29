@@ -154,56 +154,46 @@ h2. Examples:
 
 h1. &nbsp;
 
-h1. get_url_contents
+# get_url_contents
 
 (Available in Superfecta v2.2.4 - 2.2.X)
 
-h2. Description:
+## Description:
 
-* *get_url_contents (string _url_, [array _post_data_], [string _referrer_], [string _cookie_file_], [string _useragent_])*
+**get_url_contents (string _url_, [array _post_data_], [string _referrer_], [string _cookie_file_], [string _useragent_])**
+Returns a string containing the contents of url specified by _url_ and other optional parameters.
 
-  Returns a string containing the contents of url specified by _url_ and other optional parameters.
+## Parameters:
 
-h2. Parameters:
+### url  -- (required)
+A string containing the full url of the page you would like to receive.
 
-> h3. url  -- (required)
+### post_data  -- (optional)
+An array containing the data you would like to post.  If not provided or set to false, no data will be posted.
 
-> A string containing the full url of the page you would like to receive.
+### referrer -- (optional)
+A string containing the full url of the referring page.  If not provided or set to false, no referrer will be used.
 
+### cookie_file -- (optional)
+A string containing the full path to the file you will use to store cookie data.  If not provided or set to false, cookies will not be used.
 
-> h3. post_data  -- (optional)
-
-> An array containing the data you would like to post.  If not provided or set to false, no data will be posted.
-
-
-> h3. referrer -- (optional)
-
-> A string containing the full url of the referring page.  If not provided or set to false, no referrer will be used.
-
-> h3. cookie_file -- (optional)
-
-> A string containing the full path to the file you will use to store cookie data.  If not provided or set to false, cookies will not be used.
+### useragent -- (optional)
+A string containing the user agent to masquerade as.  If not provided or set to false, the default user agent is:
+Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.1) Gecko/20061204 Firefox/2.0.0.1
 
 
-> h3. useragent -- (optional)
+## Examples:
 
-> A string containing the user agent to masquerade as.  If not provided or set to false, the default user agent is: 
->* Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.1) Gecko/20061204 Firefox/2.0.0.1
-
-
-h2. Examples:
-
-> h3. Simple url
-
-><pre>
+### Simple url
+```php
 // Set the url
 $url = "http://www.google.com";
 
 // Get the url
 $result = get_url_contents($url);
-</pre>
+```
 
-> h3. Post data
+### Post data
 
 ><pre>
 // Create the post array.  The key is the form element's name, the value is the form element's value
