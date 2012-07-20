@@ -8,7 +8,7 @@ They are:
 
 ## Description:
 
-**get_url_contents (string _url_, [array _post_data_], [string _referrer_], [string _cookie_file_], [string _useragent_])**
+**_get_url_contents (string _url_, [array _post_data_], [string _referrer_], [string _cookie_file_], [string _useragent_])**
 Returns a string containing the contents of url specified by _url_ and other optional parameters.
 
 ## Parameters:
@@ -38,7 +38,7 @@ Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.1) Gecko/20061204 Firef
 $url = "http://www.google.com";
 
 // Get the url
-$result = get_url_contents($url);
+$result = $this->get_url_contents($url);
 ```
 
 ### Post data
@@ -55,7 +55,7 @@ $post_data = array(
 $url = "http://www.maypage.com/form_proccessing_page";
 
 // Post the form data and return the results
-$result = get_url_contents($url, $post_data);
+$result = $this->get_url_contents($url, $post_data);
 ```
 
 ###  Using cookies and referrer to post data to a page requiring cookies and a referrer.
@@ -85,10 +85,10 @@ $cookie_file = tempnam("/tmp", "CURLCOOKIE");
 
 // Load the results page once to get some cookies set.
 // The first result will fail, but the cookie file will be populated
-$result = get_url_contents($url,$post_data,$referrer,$cookie_file);
+$result = $this->get_url_contents($url,$post_data,$referrer,$cookie_file);
 
 // Load the results page again, now that our cookie file has valid cookies
-$result = get_url_contents($url,$post_data,$referrer,$cookie_file);
+$result = $this->get_url_contents($url,$post_data,$referrer,$cookie_file);
 
 // Delete the temporary cookie file, since we no longer need it
 @unlink($cookie_file);
