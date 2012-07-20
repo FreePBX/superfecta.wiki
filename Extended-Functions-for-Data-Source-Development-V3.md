@@ -2,7 +2,25 @@ There are 4 principle functions available to the caller ID sources.
 
 They are:
 
+* *[[SearchURL|Extended functions for data source development v3#SearchURL]]* Returns the first matched element in a URL. Combines the functionality of preg_match and get_url_contents into one file. Will return FALSE if no match was found. Otherwise will return result AND will pass-by-reference on $match
+
+* *[[ExtractMatch|Extended functions for data source development v3#ExtractMatch]]* Extract the CID from a preg_match'd array (also works with returned data from function SearchURL)
+
 * *[[get_url_contents|Extended functions for data source development v3#get_url_contents]]* Returns a string containing the contents of url specified by _url_ and other optional parameters.
+
+* *[[sys_get_temp_dir|Extended functions for data source development v3#sys_get_temp_dir]]* Returns the system defined temporary location for files
+
+# SearchURL
+
+## Description:
+
+**_SearchURL**
+
+## Parameters:
+
+
+## Examples:
+
 
 # get_url_contents
 
@@ -81,7 +99,7 @@ $post_data = array(
 );
 
 // Create a temporary path for a cookie file in the /tmp directory
-$cookie_file = tempnam("/tmp", "CURLCOOKIE");
+$cookie_file = tempnam($this->sys_get_temp_dir(), "CURLCOOKIE");
 
 // Load the results page once to get some cookies set.
 // The first result will fail, but the cookie file will be populated
