@@ -1,7 +1,7 @@
 Getting Caller ID Names (CNAM) from the internet is a pain in the but and worse, frequently requires a fair bit of maintenance as web pages change their output formats.  Enough people ask about how to create/debug/understand web lookup sources that this page was created to give them a push in the right direction.  These notes are valid for Superfecta 2.x only, though the concepts will work with other versions with minor differences in details.  I develop sources by editing files directly on the server, and testing numbers via the debug feature in Superfecta.  No reloads are necessary between edits, just save the file and trigger the lookup.
 
 ## Big Picture
-Individual lookup sources for Superfecta 2.x are stored in the folder `/<webroot>/admin/modules/superfecta/bin/` which in Centos translates to `/var/www/html/admin/modules/superfecta/bin/` in individual PHP files.  Even with a vague understanding of programming languages, when you look through one of these files, you will get a sense of what is being accomplished.  For web lookups there are two main parts, getting the contents of a URL and searching through those contents for the CNAM.  The phone number variable is available in the PHP code as the variable `$thenumber` and when found you set the CNAM to the variable `$caller_id`.
+Individual lookup source modules for Superfecta 2.x are stored in the folder `/<webroot>/admin/modules/superfecta/bin/` which in Centos is `/var/www/html/admin/modules/superfecta/bin/` as individual PHP files.  Even with a vague understanding of programming languages, when you look through one of these files, you will get a sense of what is being accomplished.  For web lookups there are two main parts, getting the contents of a URL and searching through those contents for the CNAM.  The phone number variable is available in the PHP code as the variable `$thenumber` and when found you set the CNAM to the variable `$caller_id`.
 
 ### get_url_contents
 Looking at one of the existing web lookup sources, somewhere in the code you will see a line similar to this:
@@ -14,7 +14,7 @@ $url = "http://numberlooker.com/search?$thenumber";
 ```
 Here is a complex example of a URL searching the Australian yellow pages with Google (because the site doesn't have reverse lookup itself) and where the phone number is broken into smaller parts with variables `$num1`, `$num2` and `$num3`:
 ```php
-http://www.google.com/search?num=30&hl=en&lr=&safe=off&as_qdr=all&q=%22".$num1."+".$num2."+".$num3."%22+site%3Awww.yellowpages.com.au+-site%3Awww.yellowpages.com.au%2Fsearch&btnG=Search
+$url = http://www.google.com/search?num=30&hl=en&lr=&safe=off&as_qdr=all&q=%22".$num1."+".$num2."+".$num3."%22+site%3Awww.yellowpages.com.au+-site%3Awww.yellowpages.com.au%2Fsearch&btnG=Search
 ```
 There then follows the actual URL capture which is done by the function `get_url_contents` which would look like this: `$value = get_url_contents($url);`  Superfecta version 2.2.5 and earlier has no ability to do any logging, so it is necessary for the developer to do it them self.  During development, I will add the following lines immediately after get_url_contents line, which will dump the URL contents to a text file I can then examine:
 ```php
