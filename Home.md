@@ -5,7 +5,7 @@
 
 ## Articles Related to the 2.2.x Releases
 ### Users
-[Important announcement for whocalled.us users](Important-announcement-for-whocalled.us-users)
+[Important announcement for whocalled.us users](https://github.com/POSSA/Caller-ID-Superfecta/wiki/Important-announcement-for-whocalled.us-users)
 
 [Installing CID Superfecta 2.x](https://github.com/POSSA/Caller-ID-Superfecta/wiki/Installing-Caller-ID-Superfecta-v2.2.5-Module-for-FreePBX)
 
