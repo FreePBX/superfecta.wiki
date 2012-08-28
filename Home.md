@@ -5,13 +5,13 @@
 
 ## Articles Related to the 2.2.x Releases
 ### Users
-[Important announcement for whocalled.us users](https://github.com/tm1000/Caller-ID-Superfecta/wiki/Important-announcement-for-whocalled.us-users)
+[Important announcement for whocalled.us users](https://github.com/POSSA/Caller-ID-Superfecta/wiki/Important-announcement-for-whocalled.us-users)
 
-[Installing CID Superfecta 2.x](https://github.com/tm1000/Caller-ID-Superfecta/wiki/Installing-Caller-ID-Superfecta-v2.2.5-Module-for-FreePBX)
+[Installing CID Superfecta 2.x](https://github.com/POSSA/Caller-ID-Superfecta/wiki/Installing-Caller-ID-Superfecta-v2.2.5-Module-for-FreePBX)
 
-[CID Superfecta 2.x Dependencies](https://github.com/tm1000/Caller-ID-Superfecta/wiki/2.x-Dependencies)
+[CID Superfecta 2.x Dependencies](https://github.com/POSSA/Caller-ID-Superfecta/wiki/2.x-Dependencies)
 
-[Troubleshooting CID Superfecta 2.x](https://github.com/tm1000/Caller-ID-Superfecta/wiki/Troubleshooting-CID-Superfecta-2.x)
+[Troubleshooting CID Superfecta 2.x](https://github.com/POSSA/Caller-ID-Superfecta/wiki/Troubleshooting-CID-Superfecta-2.x)
 ### 2.x Developers
 [[Using the Extended Functions for Data Source Development]]
 
