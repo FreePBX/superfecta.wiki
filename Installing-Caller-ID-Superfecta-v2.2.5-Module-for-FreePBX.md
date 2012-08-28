@@ -11,7 +11,7 @@ If you have created your own data source, or performed custom modification to an
 
 #### Installation:
 
-**Step 1:** Download the most current version of the module to your desktop [From Here](http://www.the159.com/superfecta/superfecta-latest.tgz)
+**Step 1:** Download the most current version of the module to your desktop [From Here](http://https://github.com/POSSA/Caller-ID-Superfecta/downloads)
 
 Don’t decompress the archive!
 
@@ -37,24 +37,8 @@ The module installer has already created the entry for Caller ID Superfecta. Sel
 
 The module installer has already created the entry for Caller ID Superfecta. Select if from the list.  In the USERNAME enter MAINT, PASSWORD field enter your current PBXIAF MAINT password.
 
-**Conditions/Prerequisites:**
-
-This module is compatible with the security models used in, and has been tested with the following distributions:
-
-"Fonicatec PABX":http://www.fonicaprojects.com/
-
-"Foncordiax":http://www.foncordiax.com
-
-"PBX In a Flash":http://www.pbxinaflash.com
-
-"TrixBOX CE":http://www.trixbox.org
-
-"Elastix":http://www.elastix.org/
-
 **Asterisk Compatibility**
 This Module is tested and known to work with Asterisk versions 1.4 - 1.8.
 
 **_Credits:_**
-The CallerID Superfecta was written originally by Ward Mundy, as the Caller ID Trifecta. It has evolved to support more sources, and is now maintained by the community of "forum users at PBX In a Flash":http://pbxinaflash.com/forum.
-
-The Superfecta was converted to FreePBX Module format by Tony Shiffer & Jerry Swordsteel.
+The CallerID Superfecta was written originally by Ward Mundy, as the Caller ID Trifecta and later converted to FreePBX Module format by Tony Shiffer & Jerry Swordsteel. It has continuously evolved to support more sources, and is now maintained by the PBX Open Source Software Alliance (POSSA): http://pbxossa.org
