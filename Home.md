@@ -17,7 +17,7 @@
 
 [[Getting-CNAM-from-a-Web-Page]]
 
-[2.x Auto Update Repositories](2.x-Auto-Update-repos)
+[Working with 2.x Auto Update Repos](https://github.com/POSSA/Caller-ID-Superfecta/wiki/2.x-Auto-Update-repos)
 
 ## Articles Related to the 3.x Releases
 [Extended Functions for Data Source Development V3](https://github.com/POSSA/Caller-ID-Superfecta/wiki/Extended-Functions-for-Data-Source-Development-V3)
