@@ -1,8 +1,8 @@
 ## POSSA Github Strategy
 As a minimum, all POSSA FreePBX module projects will have a master and a working branch.  The master branch will be always be current release version of the sofware, and is configured with a service hook as follows:
-admin -> Service Hooks -> WebHook URLS -> "http://www.pbxossa.org/gh/webhook.php" 
+`admin -> Service Hooks -> WebHook URLS -> "http://www.pbxossa.org/gh/webhook.php"` 
 once the webhook is defined, all pushes to the master branch will automatically get packaged into a tarball and stored in:
-http://www.pbxossa.org/files/<module short name>/ filename-version.tgz
+`http://www.pbxossa.org/files/<module short name>/ filename-version.tgz`
 Since the current release version of the module will always be in the master branch, we use the contents of master/module.xml to notify users of version updates.
 
 The working branch will be used to commit all changes.  Periodically when it is decided to issue an updated version, any github user with write permission can increment the version number in module.xml and issue a pull request (button at top centre of github page), notifying all POSSA members that there is a version ready for testing and comment. At the end of testing/comments, merge the pull request and the package is automatically created via the webhook.
