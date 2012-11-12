@@ -1,0 +1,1 @@
+## POSSA PHP Style Guide
