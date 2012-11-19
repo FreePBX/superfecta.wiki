@@ -10,10 +10,16 @@ Above all, there are several style rules you should always keep in mind:
 
 - When displaying tabs in your editor, they should be displayed as 4 spaces. This means that each tab character you have (`\t`) should be represented as 4 characters in length. This way, when you're writing code, you'll always have the same margins regardless of what project you're working on.
 
-Unofficial placeholder text
-```php
-	//unofficial placeholder code
-	if ($foo['tempdir'] == "") {
-		$foo['tempdir'] = "/var/spool/asterisk/tmp/";
-	}
-```
+- Use same-line curly braces, for instance:
+  ```php
+  // WRONG
+  if ($x == 'hi')
+  {
+      $x = 'yo!';
+  }
+
+  // RIGHT
+  if ($x == 'hi') {
+      $x = 'yo!';
+  }
+  ```
