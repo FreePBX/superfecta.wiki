@@ -11,7 +11,7 @@ If you have created your own data source, or performed custom modification to an
 
 #### Installation:
 
-**Step 1:** Download the most current version of the module to your desktop [From Here](https://github.com/POSSA/Caller-ID-Superfecta/downloads)
+**Step 1:** Download the most current version of the module to your desktop [From Here](http://pbxossa.org/files/superfecta/)
 
 Don’t decompress the archive!
 
