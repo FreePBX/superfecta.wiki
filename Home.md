@@ -41,8 +41,11 @@ Once a Superfecta scheme is configured, it is wise to test it with a selection o
 
 ### 2.11.x Developer Information
 [Extended Functions for Data Source Development](https://github.com/POSSA/Caller-ID-Superfecta/wiki/Extended-Functions-for-Data-Source-Development-V3)
+
 [[POSSA-PHP-Style-Guide]]
+
 [[Working-with-GIT]]
+
 [[Getting-CNAM-from-a-Web-Page]]
 
 ### Links to Legacy Wiki Pages
