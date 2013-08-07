@@ -23,3 +23,6 @@
 
 ## Articles Related to the 3.x Releases
 [Extended Functions for Data Source Development V3](https://github.com/POSSA/Caller-ID-Superfecta/wiki/Extended-Functions-for-Data-Source-Development-V3)
+
+### Links to Legacy Wiki Pages
+[[2.2.x-Legacy-Wiki-Pages]]
