@@ -21,7 +21,7 @@ The regex to return just the "ACME Taxi" part would look like this:
 note that parentheses and wildcard characters are used in place of the name we want returned. Some sites have different formats depending on whether the phone number is residential or business, or if it is a sponsored result, toll free, etc. It may be necessary to go thru this process with several different regex's. 
 
 #### Options
-This field is used for regex options. The help is pretty straight forward, but one thing that could be useful is the 's' option. Supposing in the example above we needed a more specific regex to prevent false matches under certain circumstances. We might want it to include the lines preceding and following the name line. To do that we would put a '.*?' wild card character in place of the newlines and use the 'm' option to permit the wildcard to match a newline. The regex would look like this:
+This field is used for regex options. The help is pretty straight forward, but one thing that could be useful is the 's' option. Supposing in the example above we needed a more specific regex to prevent false matches under certain circumstances. We might want it to include the lines preceding and following the name line. To do that we would put a '.*?' wild card character in place of the newlines and use the 's' option to permit the wildcard to match a newline. The regex would look like this:
 ```
 <div class="vcard" id="fapcard" style="display: none">.*?<div class="fn org">(.*?)</div>.*?<div class="adr">
 ```
