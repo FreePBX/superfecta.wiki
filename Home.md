@@ -37,7 +37,7 @@ Once a Superfecta scheme is configured, it is wise to test it with a selection o
 * Test Send to sources to ensure the configuration is done properly.
 
 #### Additional articles
-[[Using the Regular Expressions 1 Module]]
+[[Using the Regular Expressions Module]]
 
 [[Understanding-Superfecta-CID---DID-Rules]]
 
