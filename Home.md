@@ -10,6 +10,9 @@ Caller ID Superfecta is a free, OSS FreePBX module that allows users to lookup a
 The current branch of this project is 2.11.x (formerly referred to as 3.x, you may still see the occasional reference to that number) and all development effort is focussed on this branch. The last development branch (2.2.x) is available for users who need it and is end of life in maintenance mode only. Superfecta 2.11.x is tested on FreePBX 2.11 and is known to work with both the FreePBX Distro and PBX in a Flash distro. Superfecta 2.11.x will work on FreePBX 2.10 but older versions of FreePBX will probably have to use Superfecta 2.2.x
 
 #### Installation
+
+See detailed page with screenshots here: [[Installing-Caller-ID-Superfecta-v2.11.x-Module-for-FreePBX]]. Thanks to NonaSuomy!
+
 Superfecta 2.11.x is available from the FreePBX 2.11 "Module Admin" repos. Enable all repositories, check online and install 'Caller ID Superfecta' like any other module.
 
 For FreePBX 2.10 and earlier, Superfecta requires a manual installation. See the link below for legacy 2.2.x articles.
