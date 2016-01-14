@@ -1,5 +1,7 @@
 ## Overview, and Installation Instructions.
 
+NOTICE: These instructions are for installing legacy versions of Superfecta for end of life versions of FreeBPX. Current versions of FreePBX should have Superfecta installed from Module Admin.
+
 #### Purpose:
 
 Caller ID Superfecta provides caller ID lookup from multiple sources, including SugarCRM, Astridex, and several online sources.
