@@ -1,6 +1,6 @@
 ## Overview, and Installation Instructions.
 
-**NOTICE: These instructions are for installing legacy versions of Superfecta for end of life versions of FreeBPX. Current versions of FreePBX should have Superfecta installed from Module Admin.**
+**NOTICE: These instructions are for installing legacy versions of Superfecta for end of life versions of FreeBPX. Current versions of FreePBX should have Superfecta installed from the "Extended" repo in Module Admin.**
 
 #### Purpose:
 
