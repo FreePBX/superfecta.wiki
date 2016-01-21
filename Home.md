@@ -1,6 +1,8 @@
 Welcome to the Caller ID Superfecta Wiki
 
-Last edit August 7, 2013
+Last edit January 20, 2016
+
+Superfecta development and documentation is part of the FreePBX project. The information here is largely out of date, but kept for supporting legacy systems.
 
 Caller ID Superfecta is a free, OSS FreePBX module that allows users to lookup and display a Caller ID Name (CNAM) based on the Caller ID Number (CID). Superfecta extends the basic Caller ID Lookup in FreePBX to allow searching of dozens of online and database sources, prioritize lookup sources and cache CNAM for later reuse. In addition to lookups, Superfecta can push CNAM to a growing list of 'Send to' sources so Caller ID can be added to external databases and displayed as notification on media or mobile devices.
 
